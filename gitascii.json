@@ -1,0 +1,261 @@
+{
+  "username": "thedirtyastro",
+  "widgets": [
+    {
+      "widgetId": "header",
+      "name": "Header Widget",
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": 800,
+        "height": 90
+      },
+      "config": {},
+      "locked": false,
+      "visible": true,
+      "zIndex": 1,
+      "instanceId": "widget_1797406938769_0"
+    },
+    {
+      "instanceId": "widget_d4500372-da81-4e63-ac16-9e5789cf2073",
+      "widgetId": "codeweb-retro-grid",
+      "name": "Codeweb-retro-grid Widget",
+      "position": {
+        "x": 0,
+        "y": 106
+      },
+      "size": {
+        "width": 800,
+        "height": 260
+      },
+      "config": {
+        "selectedTechs": [
+          "ts",
+          "html",
+          "js",
+          "css",
+          "java",
+          "react",
+          "nextjs",
+          "tailwind",
+          "redux",
+          "threejs",
+          "spring",
+          "nodejs",
+          "express",
+          "mysql",
+          "mongodb",
+          "postgres",
+          "supabase",
+          "redis",
+          "aws",
+          "docker",
+          "git",
+          "github",
+          "linux",
+          "vercel",
+          "postman",
+          "vscode",
+          "figma",
+          "py",
+          "graphql",
+          "bootstrap",
+          "sass",
+          "zustand",
+          "mui",
+          "firebase",
+          "gitlab",
+          "githubactions",
+          "cloudflare",
+          "pnpm",
+          "npm",
+          "sentry",
+          "notion",
+          "netlify"
+        ],
+        "technologies": [
+          "ts",
+          "html",
+          "js",
+          "css",
+          "java",
+          "react",
+          "nextjs",
+          "tailwind",
+          "redux",
+          "threejs",
+          "spring",
+          "nodejs",
+          "express",
+          "mysql",
+          "mongodb",
+          "postgres",
+          "supabase",
+          "redis",
+          "aws",
+          "docker",
+          "git",
+          "github",
+          "linux",
+          "vercel",
+          "postman",
+          "vscode",
+          "figma",
+          "py",
+          "graphql",
+          "bootstrap",
+          "sass",
+          "zustand",
+          "mui",
+          "firebase",
+          "gitlab",
+          "githubactions",
+          "cloudflare",
+          "pnpm",
+          "npm",
+          "sentry",
+          "notion",
+          "netlify"
+        ],
+        "displayMode": "logo"
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 2
+    },
+    {
+      "instanceId": "widget_e55f8763-7092-4eb6-9647-4d543a341705",
+      "widgetId": "terminal-info",
+      "name": "Terminal-info Widget",
+      "position": {
+        "x": 0,
+        "y": 382
+      },
+      "size": {
+        "width": 392,
+        "height": 208
+      },
+      "config": {
+        "showFollowing": false,
+        "showJoined": true,
+        "showTimezone": true,
+        "showPronouns": false,
+        "showAchievements": false,
+        "showHighlights": false,
+        "showLanguages": false,
+        "hideBorder": true
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 3
+    },
+    {
+      "instanceId": "widget_fdb8c467-f393-48f2-b51b-94446037d867",
+      "widgetId": "premium-ascii-dev-score",
+      "name": "Premium-ascii-dev-score Widget",
+      "position": {
+        "x": 400,
+        "y": 366
+      },
+      "size": {
+        "width": 400,
+        "height": 250
+      },
+      "config": {
+        "lockAspectRatio": true,
+        "transparentBackground": true,
+        "backgroundColor": "transparent",
+        "accentColor": "#3fb950",
+        "secondaryColor": "#39c5cf",
+        "borderColor": "#30363d"
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 4
+    },
+    {
+      "instanceId": "widget_71170dbd-64c5-41d3-937a-f0536aea66ff",
+      "widgetId": "codeweb-showcase-cards",
+      "name": "Codeweb-showcase-cards Widget",
+      "position": {
+        "x": 0,
+        "y": 632
+      },
+      "size": {
+        "width": 800,
+        "height": 220
+      },
+      "config": {},
+      "locked": false,
+      "visible": true,
+      "zIndex": 5
+    },
+    {
+      "instanceId": "widget_b52facdf-5d27-4892-96ca-bdc668d8ce06",
+      "widgetId": "asciiprofile-heatmap",
+      "name": "Asciiprofile-heatmap Widget",
+      "position": {
+        "x": 0,
+        "y": 868
+      },
+      "size": {
+        "width": 780,
+        "height": 240
+      },
+      "config": {
+        "accentColor": "#ffa657"
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 6
+    },
+    {
+      "instanceId": "widget_46213a76-fd43-46e7-a8fc-b6f8fb1eb31f",
+      "widgetId": "codeweb-social-badge",
+      "name": "Codeweb-social-badge Widget",
+      "position": {
+        "x": 0,
+        "y": 1124
+      },
+      "size": {
+        "width": 800,
+        "height": 44
+      },
+      "config": {
+        "platforms": [
+          "github",
+          "linkedin",
+          "x",
+          "instagram",
+          "gmail",
+          "portfolio"
+        ],
+        "label_portfolio": "Portfolio",
+        "animationType": "fade-in",
+        "animationPreviewKey": 1
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 7
+    }
+  ],
+  "globalStyles": {
+    "backgroundColor": "#060606",
+    "textColor": "#e5e5e5",
+    "accentColor": "#c5ff4a",
+    "borderColor": "#252525",
+    "fontFamily": "'JetBrains Mono', monospace",
+    "borderRadius": 0,
+    "padding": 24,
+    "themeMode": "dark",
+    "templateStyle": "native"
+  },
+  "templateId": "terminal",
+  "profileSlug": "default",
+  "metadata": {
+    "revision": "rev_1797412655183_4aw93",
+    "updatedAt": "2026-12-16T09:17:37.663Z"
+  }
+}
